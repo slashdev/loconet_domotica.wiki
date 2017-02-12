@@ -59,3 +59,5 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 | 31 | Loconet address of input message    | 0 - 65535 |
 | 32 | Mask on for high input message #31  | 0 - 65535 |
 | 33 | Mask off for high input message #31 | 0 - 65535 |
+| 34 | Mask on for low input message #31  | 0 - 65535 |
+| 35 | Mask off for low input message #31 | 0 - 65535 |
