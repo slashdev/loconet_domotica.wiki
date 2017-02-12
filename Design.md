@@ -10,7 +10,7 @@ The module supports three modi:
 
 ### Modus: Fast clock enabled
 ### Modus: React on input message
-In CV value 4 the address is stored of the device on which the domotica unit will respond. If the address sends a high value, the mask of CV value 5 will be used to switch outputs on/off. If the address sends a low value, the mask of CV value 6 will be used to switch outputs on/off
+The module can react on 5 different
 
 ### Modus: Individual switches
 The module has X+1 addresses, that can be used to switch outputs on/off, by sending a opc_sw_req to the module. Let M be the address of the module, set in CV 0. Then:
@@ -56,44 +56,19 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 | 27 | Brightness output 13                | 0 - 255 |
 | 28 | Brightness output 14                | 0 - 255 |
 | 29 | Brightness output 15                | 0 - 255 |
-|    | **React on address 1**              |           |
-| 30 | Loconet address of input message    | 0 - 65535 |
-| 31 | Mask on for high input message #31  | 0 - 65535 |
-| 32 | Mask off for high input message #31 | 0 - 65535 |
-| 33 | Mask on for low input message #31   | 0 - 65535 |
-| 34 | Mask off for low input message #31  | 0 - 65535 |
-|    | **React on address 2**              |           |
-| 35 | Loconet address of input message    | 0 - 65535 |
-| 36 | Mask on for high input message #36  | 0 - 65535 |
-| 37 | Mask off for high input message #36 | 0 - 65535 |
-| 38 | Mask on for low input message #36   | 0 - 65535 |
-| 39 | Mask off for low input message #36  | 0 - 65535 |
-|    | **React on address 3**              |           |
-| 40 | Loconet address of input message    | 0 - 65535 |
-| 41 | Mask on for high input message #41  | 0 - 65535 |
-| 42 | Mask off for high input message #41 | 0 - 65535 |
-| 43 | Mask on for low input message #41   | 0 - 65535 |
-| 44 | Mask off for low input message #41  | 0 - 65535 |
-|    | **React on address 4**              |           |
-| 45 | Loconet address of input message    | 0 - 65535 |
-| 46 | Mask on for high input message #46  | 0 - 65535 |
-| 47 | Mask off for high input message #46 | 0 - 65535 |
-| 48 | Mask on for low input message #46   | 0 - 65535 |
-| 49 | Mask off for low input message #46  | 0 - 65535 |
-|    | **React on address 5**              |           |
-| 50 | Loconet address of input message    | 0 - 65535 |
-| 51 | Mask on for high input message #51  | 0 - 65535 |
-| 52 | Mask off for high input message #51 | 0 - 65535 |
-| 53 | Mask on for low input message #51   | 0 - 65535 |
-| 54 | Mask off for low input message #51  | 0 - 65535 |
-|    | **React on address 6**              |           |
-| 55 | Loconet address of input message    | 0 - 65535 |
-| 56 | Mask on for high input message #56  | 0 - 65535 |
-| 57 | Mask off for high input message #56 | 0 - 65535 |
-| 58 | Mask on for low input message #56   | 0 - 65535 |
-| 59 | Mask off for low input message #56  | 0 - 65535 |
 
-From 60 - 239 the addresses are used for the fast clock modus:
+From 30 - 59 the CV numbers are used for the react on modus:
+
+|No|React address|Mask on high|Mask off high|Mask on low|Mask off low|
+|--|-------------|------------|-------------|-----------|------------|
+|1 | 30          | 31         | 32          | 33        | 34         |
+|2 | 35          | 36         | 37          | 38        | 39         |
+|3 | 40          | 41         | 42          | 43        | 44         |
+|4 | 45          | 46         | 47          | 48        | 49         |
+|5 | 50          | 51         | 52          | 53        | 54         |
+|6 | 55          | 56         | 57          | 58        | 59         |
+
+From 60 - 239 the CV numbers are used for the fast clock modus:
 
 |Time|Mask on|Mask off|
 |----|-------|--------|
