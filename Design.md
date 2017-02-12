@@ -4,22 +4,30 @@ The code supports up to 16 outputs.
 
 ## Modi
 The module supports three modi:
-* Fast clock enabled
 * React on an input message (B2, opc_input_rep)
 * Indiviual switches per output (switch using opc_sw_req)
+* Fast clock enabled
 
-### Modus: Fast clock enabled
 ### Modus: React on input message
-The module can react on 5 different
+The module can react on 6 addresses that send opc_input_rep (0xB2) messages. For each address, the response on a high and low value can be set. A response always consists of two masks: a mask to switch on outputs, and a mask to switch off outputs.
 
 ### Modus: Individual switches
 The module has X+1 addresses, that can be used to switch outputs on/off, by sending a opc_sw_req to the module. Let M be the address of the module, set in CV 0. Then:
 
-    M+0: output 0 is switched
-    M+1: output 1 is switched
-    ...
-    M+15: output 15 is switched
-    M+16: all outputs are switched
+|Address| Corresponding output|
+|-------|---------------------|
+| M+0   | Output 0  |
+| M+0   | Output 0  |
+| M+0   | Output 0  |
+| M+0   | Output 0  |
+| M+0   | Output 0  |
+
+
+### Modus: Fast clock enabled
+There are 60 time stamps available on which the module can respond. A response consists of two masks: one to switch on outputs, and one to switch off outputs. 
+If the timestamp is reached by the fast clock, then the system responds by switching the outputs on/off based on these two masks.
+
+The fast clock modus supports two flavors: overridable (CV value 1) and overrides (CV value 2). In the overridable setting, the fast clock leaves outputs that are switched off/on by the other modi untouched. In the overrides setting, the fast clock simply overrides these.
 
 ## Masks
 We use masks to switch the output, bitwise.3
@@ -62,19 +70,19 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 From 30 - 59 the CV numbers are used for the react on modus:
 
 
-|Number|React address|Mask on high|Mask off high|Mask on low|Mask off low|
-|------|-------------|------------|-------------|-----------|------------|
-|    1 | 30          | 31         | 32          | 33        | 34         |
-|    2 | 35          | 36         | 37          | 38        | 39         |
-|    3 | 40          | 41         | 42          | 43        | 44         |
-|    4 | 45          | 46         | 47          | 48        | 49         |
-|    5 | 50          | 51         | 52          | 53        | 54         |
-|    6 | 55          | 56         | 57          | 58        | 59         |
+|React on address|Mask on high|Mask off high|Mask on low|Mask off low|
+|----------------|------------|-------------|-----------|------------|
+| 30             | 31         | 32          | 33        | 34         |
+| 35             | 36         | 37          | 38        | 39         |
+| 40             | 41         | 42          | 43        | 44         |
+| 45             | 46         | 47          | 48        | 49         |
+| 50             | 51         | 52          | 53        | 54         |
+| 55             | 56         | 57          | 58        | 59         |
 
 From 60 - 239 the CV numbers are used for the fast clock modus:
 
-|Time|Mask on|Mask off|
-|----|-------|--------|
+|Time stamp|Mask on|Mask off|
+|----------|-------|--------|
 |60|61|62|
 |63|64|65|
 |66|67|68|
