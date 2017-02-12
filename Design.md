@@ -21,7 +21,13 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
     M+15: output 15 is switched
     M+16: all outputs are switched
 
-## Masks and brightness of outputs
+## Masks
+We use masks to switch the output, bitwise.
+|15|14|13|12|11|10|09|08|07|06|05|04|03|02|01|00|
+|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+|Out15|Out14|Out13|Out12|Out11|Out10|Out09|Out08|Out07|Out06|Out05|Out04|Out03|Out02|Out01|Out00|
+
+For example value 65535 switches all outputs, value 34945 switches outputs 0, 7, 11 and 15.
 
 ## Denoting time in the interval CVs
 
@@ -34,21 +40,21 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
 | 3 | Fast clock modus                 |0 - switched off|
 |   |                                  |1 - switched on, overridable by other modi|
 |   |                                  |2 - switched on, fast clock always overrides other modi|
-| 4 | Brightness output 0              | 0 - 255 |
-| 5 | Brightness output 2              | 0 - 255 |
-| 6 | Brightness output 3              | 0 - 255 |
-| 7 | Brightness output 4              | 0 - 255 |
-| 8 | Brightness output 5              | 0 - 255 |
-| 9 | Brightness output 6              | 0 - 255 |
-|10 | Brightness output 7              | 0 - 255 |
-|11 | Brightness output 8              | 0 - 255 |
-|12 | Brightness output 9              | 0 - 255 |
-|13 | Brightness output 10             | 0 - 255 |
-|14 | Brightness output 11             | 0 - 255 |
-|15 | Brightness output 12             | 0 - 255 |
-|16 | Brightness output 13             | 0 - 255 |
-|17 | Brightness output 14             | 0 - 255 |
-|18 | Brightness output 15             | 0 - 255 |
-|19 | Loconet address of input message | 0 - 65535 |
-|20 | Mask for high input message      | 0 - 65535 |
-|21 | Mask for low input message       | 0 - 65535 |
+| 16 | Brightness output 0              | 0 - 255 |
+| 17 | Brightness output 2              | 0 - 255 |
+| 18 | Brightness output 3              | 0 - 255 |
+| 19 | Brightness output 4              | 0 - 255 |
+| 20 | Brightness output 5              | 0 - 255 |
+| 21 | Brightness output 6              | 0 - 255 |
+| 22 | Brightness output 7              | 0 - 255 |
+| 23 | Brightness output 8              | 0 - 255 |
+| 24 | Brightness output 9              | 0 - 255 |
+| 25 | Brightness output 10             | 0 - 255 |
+| 26 | Brightness output 11             | 0 - 255 |
+| 27 | Brightness output 12             | 0 - 255 |
+| 28 | Brightness output 13             | 0 - 255 |
+| 29 | Brightness output 14             | 0 - 255 |
+| 30 | Brightness output 15             | 0 - 255 |
+| 31 | Loconet address of input message    | 0 - 65535 |
+| 32 | Mask on for high input message #31  | 0 - 65535 |
+| 33 | Mask off for high input message #31 | 0 - 65535 |
