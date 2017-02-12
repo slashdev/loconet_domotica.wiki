@@ -17,11 +17,22 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
 |Address| Corresponding output|
 |-------|---------------------|
 | M+0   | Output 0  |
-| M+0   | Output 0  |
-| M+0   | Output 0  |
-| M+0   | Output 0  |
-| M+0   | Output 0  |
-
+| M+1   | Output 1  |
+| M+2   | Output 2  |
+| M+3   | Output 3  |
+| M+4   | Output 4  |
+| M+5   | Output 5  |
+| M+6   | Output 6  |
+| M+7   | Output 7  |
+| M+8   | Output 8  |
+| M+9   | Output 9  |
+| M+10  | Output 10 |
+| M+11  | Output 11 |
+| M+12  | Output 12 |
+| M+13  | Output 13 |
+| M+14  | Output 14 |
+| M+15  | Output 15 |
+| M+16  | All outputs |
 
 ### Modus: Fast clock enabled
 There are 60 time stamps available on which the module can respond. A response consists of two masks: one to switch on outputs, and one to switch off outputs. 
