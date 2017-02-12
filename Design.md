@@ -41,66 +41,118 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 | 3 | Fast clock modus                     |0 - switched off|
 |   |                                      |1 - switched on, overridable by other modi|
 |   |                                      |2 - switched on, fast clock always overrides other modi|
-| 16 | Brightness output 0                 | 0 - 255 |
-| 17 | Brightness output 2                 | 0 - 255 |
-| 18 | Brightness output 3                 | 0 - 255 |
-| 19 | Brightness output 4                 | 0 - 255 |
-| 20 | Brightness output 5                 | 0 - 255 |
-| 21 | Brightness output 6                 | 0 - 255 |
-| 22 | Brightness output 7                 | 0 - 255 |
-| 23 | Brightness output 8                 | 0 - 255 |
-| 24 | Brightness output 9                 | 0 - 255 |
-| 25 | Brightness output 10                | 0 - 255 |
-| 26 | Brightness output 11                | 0 - 255 |
-| 27 | Brightness output 12                | 0 - 255 |
-| 28 | Brightness output 13                | 0 - 255 |
-| 29 | Brightness output 14                | 0 - 255 |
-| 30 | Brightness output 15                | 0 - 255 |
+| 15 | Brightness output 0                 | 0 - 255 |
+| 16 | Brightness output 2                 | 0 - 255 |
+| 17 | Brightness output 3                 | 0 - 255 |
+| 18 | Brightness output 4                 | 0 - 255 |
+| 19 | Brightness output 5                 | 0 - 255 |
+| 20 | Brightness output 6                 | 0 - 255 |
+| 21 | Brightness output 7                 | 0 - 255 |
+| 22 | Brightness output 8                 | 0 - 255 |
+| 23 | Brightness output 9                 | 0 - 255 |
+| 24 | Brightness output 10                | 0 - 255 |
+| 25 | Brightness output 11                | 0 - 255 |
+| 26 | Brightness output 12                | 0 - 255 |
+| 27 | Brightness output 13                | 0 - 255 |
+| 28 | Brightness output 14                | 0 - 255 |
+| 29 | Brightness output 15                | 0 - 255 |
 |    | **React on address 1**              |           |
-| 31 | Loconet address of input message    | 0 - 65535 |
-| 32 | Mask on for high input message #31  | 0 - 65535 |
-| 33 | Mask off for high input message #31 | 0 - 65535 |
-| 34 | Mask on for low input message #31   | 0 - 65535 |
-| 35 | Mask off for low input message #31  | 0 - 65535 |
+| 30 | Loconet address of input message    | 0 - 65535 |
+| 31 | Mask on for high input message #31  | 0 - 65535 |
+| 32 | Mask off for high input message #31 | 0 - 65535 |
+| 33 | Mask on for low input message #31   | 0 - 65535 |
+| 34 | Mask off for low input message #31  | 0 - 65535 |
 |    | **React on address 2**              |           |
-| 36 | Loconet address of input message    | 0 - 65535 |
-| 37 | Mask on for high input message #36  | 0 - 65535 |
-| 38 | Mask off for high input message #36 | 0 - 65535 |
-| 39 | Mask on for low input message #36   | 0 - 65535 |
-| 40 | Mask off for low input message #36  | 0 - 65535 |
+| 35 | Loconet address of input message    | 0 - 65535 |
+| 36 | Mask on for high input message #36  | 0 - 65535 |
+| 37 | Mask off for high input message #36 | 0 - 65535 |
+| 38 | Mask on for low input message #36   | 0 - 65535 |
+| 39 | Mask off for low input message #36  | 0 - 65535 |
 |    | **React on address 3**              |           |
-| 41 | Loconet address of input message    | 0 - 65535 |
-| 42 | Mask on for high input message #41  | 0 - 65535 |
-| 43 | Mask off for high input message #41 | 0 - 65535 |
-| 44 | Mask on for low input message #41   | 0 - 65535 |
-| 45 | Mask off for low input message #41  | 0 - 65535 |
+| 40 | Loconet address of input message    | 0 - 65535 |
+| 41 | Mask on for high input message #41  | 0 - 65535 |
+| 42 | Mask off for high input message #41 | 0 - 65535 |
+| 43 | Mask on for low input message #41   | 0 - 65535 |
+| 44 | Mask off for low input message #41  | 0 - 65535 |
 |    | **React on address 4**              |           |
-| 46 | Loconet address of input message    | 0 - 65535 |
-| 47 | Mask on for high input message #46  | 0 - 65535 |
-| 48 | Mask off for high input message #46 | 0 - 65535 |
-| 49 | Mask on for low input message #46   | 0 - 65535 |
-| 50 | Mask off for low input message #46  | 0 - 65535 |
-|    | **React on address 3**              |           |
-| 41 | Loconet address of input message    | 0 - 65535 |
-| 42 | Mask on for high input message #41  | 0 - 65535 |
-| 43 | Mask off for high input message #41 | 0 - 65535 |
-| 44 | Mask on for low input message #41   | 0 - 65535 |
-| 45 | Mask off for low input message #41  | 0 - 65535 |
-|    | **React on address 4**              |           |
-| 46 | Loconet address of input message    | 0 - 65535 |
-| 47 | Mask on for high input message #46  | 0 - 65535 |
-| 48 | Mask off for high input message #46 | 0 - 65535 |
-| 49 | Mask on for low input message #46   | 0 - 65535 |
-| 50 | Mask off for low input message #46  | 0 - 65535 |
+| 45 | Loconet address of input message    | 0 - 65535 |
+| 46 | Mask on for high input message #46  | 0 - 65535 |
+| 47 | Mask off for high input message #46 | 0 - 65535 |
+| 48 | Mask on for low input message #46   | 0 - 65535 |
+| 49 | Mask off for low input message #46  | 0 - 65535 |
 |    | **React on address 5**              |           |
-| 51 | Loconet address of input message    | 0 - 65535 |
-| 52 | Mask on for high input message #51  | 0 - 65535 |
-| 53 | Mask off for high input message #51 | 0 - 65535 |
-| 54 | Mask on for low input message #51   | 0 - 65535 |
-| 55 | Mask off for low input message #51  | 0 - 65535 |
+| 50 | Loconet address of input message    | 0 - 65535 |
+| 51 | Mask on for high input message #51  | 0 - 65535 |
+| 52 | Mask off for high input message #51 | 0 - 65535 |
+| 53 | Mask on for low input message #51   | 0 - 65535 |
+| 54 | Mask off for low input message #51  | 0 - 65535 |
 |    | **React on address 6**              |           |
-| 56 | Loconet address of input message    | 0 - 65535 |
-| 57 | Mask on for high input message #56  | 0 - 65535 |
-| 58 | Mask off for high input message #56 | 0 - 65535 |
-| 59 | Mask on for low input message #56   | 0 - 65535 |
-| 60 | Mask off for low input message #56  | 0 - 65535 |
+| 55 | Loconet address of input message    | 0 - 65535 |
+| 56 | Mask on for high input message #56  | 0 - 65535 |
+| 57 | Mask off for high input message #56 | 0 - 65535 |
+| 58 | Mask on for low input message #56   | 0 - 65535 |
+| 59 | Mask off for low input message #56  | 0 - 65535 |
+
+From 60 - 239 the addresses are used as time slots:
+|Time|Mask on|Mask off|
+|----|-------|--------|
+|60|61|62|
+|63|64|65|
+|66|67|68|
+|69|70|71|
+|72|73|74|
+|75|76|77|
+|78|79|80|
+|81|82|83|
+|84|85|86|
+|87|88|89|
+|90|91|92|
+|93|94|95|
+|96|97|98|
+|99|100|101|
+|102|103|104|
+|105|106|107|
+|108|109|110|
+|111|112|113|
+|114|115|116|
+|117|118|119|
+|120|121|122|
+|123|124|125|
+|126|127|128|
+|129|130|131|
+|132|133|134|
+|135|136|137|
+|138|139|140|
+|141|142|143|
+|144|145|146|
+|147|148|149|
+|150|151|152|
+|153|154|155|
+|156|157|158|
+|159|160|161|
+|162|163|164|
+|165|166|167|
+|168|169|170|
+|171|172|173|
+|174|175|176|
+|177|178|179|
+|180|181|182|
+|183|184|185|
+|186|187|188|
+|189|190|191|
+|192|193|194|
+|195|196|197|
+|198|199|200|
+|201|202|203|
+|204|205|206|
+|207|208|209|
+|210|211|212|
+|213|214|215|
+|216|217|218|
+|219|220|221|
+|222|223|224|
+|225|226|227|
+|228|229|230|
+|231|232|233|
+|234|235|236|
+|237|238|239|
