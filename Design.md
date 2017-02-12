@@ -56,8 +56,27 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 | 28 | Brightness output 13             | 0 - 255 |
 | 29 | Brightness output 14             | 0 - 255 |
 | 30 | Brightness output 15             | 0 - 255 |
+|    |                                  |         |
 | 31 | Loconet address of input message    | 0 - 65535 |
 | 32 | Mask on for high input message #31  | 0 - 65535 |
 | 33 | Mask off for high input message #31 | 0 - 65535 |
 | 34 | Mask on for low input message #31  | 0 - 65535 |
 | 35 | Mask off for low input message #31 | 0 - 65535 |
+|    |                                     |         |
+| 36 | Loconet address of input message    | 0 - 65535 |
+| 37 | Mask on for high input message #36  | 0 - 65535 |
+| 38 | Mask off for high input message #36 | 0 - 65535 |
+| 39 | Mask on for low input message #36  | 0 - 65535 |
+| 40 | Mask off for low input message #36 | 0 - 65535 |
+|    |                                     |         |
+| 41 | Loconet address of input message    | 0 - 65535 |
+| 42 | Mask on for high input message #41  | 0 - 65535 |
+| 43 | Mask off for high input message #41 | 0 - 65535 |
+| 44 | Mask on for low input message #41  | 0 - 65535 |
+| 45 | Mask off for low input message #41 | 0 - 65535 |
+|    |                                    |         |
+| 46 | Loconet address of input message    | 0 - 65535 |
+| 47 | Mask on for high input message #46  | 0 - 65535 |
+| 48 | Mask off for high input message #46 | 0 - 65535 |
+| 49 | Mask on for low input message #46  | 0 - 65535 |
+| 50 | Mask off for low input message #46 | 0 - 65535 |
