@@ -27,7 +27,7 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
 0. Address of the module
 1. reserved
 2. Priority
-3. fast clock enabled: 0 - switched off, 1 - switched on
+3. fast clock enabled: 0 - switched off, 1 - switched on, overridable by other modi, 2 - switched on, fast clock always overrides other modi
 4. React on input message: 0 - switched off, x > 0 -> x is the address
 5. Mask if input message is high
 6. Mask if input message is low
