@@ -11,7 +11,7 @@ The module supports three modi:
 The module can react on 6 addresses that send opc_input_rep (0xB2) messages. For each address, the response on a high and low value can be set. A response always consists of two masks: a mask to switch on outputs, and a mask to switch off outputs.
 
 ### Modus: Individual switches
-The module has 16+1 addresses, that can be used to switch outputs on/off, by sending a opc_sw_req to the module. Let M be the address of the module, set in CV 0. Then:
+The module has 16+1 addresses, that can be used to switch outputs on/off, by sending a opc_sw_req to the module. Let M be the address of the module, set in LNCV 0. Then:
 
 |Address| Corresponding output|
 |-------|---------------------|
@@ -37,7 +37,7 @@ The module has 16+1 addresses, that can be used to switch outputs on/off, by sen
 There are 60 time stamps available on which the module can respond. A response consists of two masks: one to switch on outputs, and one to switch off outputs. 
 If the timestamp is reached by the fast clock, then the system responds by switching the outputs on/off based on these two masks.
 
-The fast clock modus supports two flavors: overridable (CV value 1) and overrides (CV value 2). In the overridable setting, the fast clock leaves outputs that are switched off/on by the other modi untouched. In the overrides setting, the fast clock simply overrides these.
+The fast clock modus supports two flavors: overridable (value 1) and overrides (value 2). In the overridable setting, the fast clock leaves outputs that are switched off/on by the other modi untouched. In the overrides setting, the fast clock simply overrides these.
 
 ## Masks
 We use masks to switch the output. Each bit corresponds to an output:
@@ -48,17 +48,17 @@ We use masks to switch the output. Each bit corresponds to an output:
 
 For example value 65535 switches all outputs, value 34945 switches outputs 0, 7, 11 and 15.
 
-## Denoting time in the interval CVs
+## Denoting time
 
 For now, we choose a simple format to denote timestamps as an int:
 
     Time = hours * 100 + minutes
 
-E.g., the CV value 1735 corresponds to timestamp 17:35.
+E.g., the value 1735 corresponds to timestamp 17:35.
 
-## CV values
-|CV |Name                                  |Possible values|
-|---|--------------------------------------|---------------|
+## LNCV values
+|LNCV |Name                                  |Possible values|
+|-----|--------------------------------------|---------------|
 | 0 | Address of the module                | 1 - 65535 |
 | 1 | **Reserved**                         |      |
 | 2 | Priority                             | 1-10 |
@@ -83,7 +83,7 @@ E.g., the CV value 1735 corresponds to timestamp 17:35.
 | 28 | Brightness output 14                | 0 - 255 |
 | 29 | Brightness output 15                | 0 - 255 |
 
-From 30 - 59 the CV numbers are used for the react on modus:
+From 30 - 59 the LNCV numbers are used for the react on modus:
 
 
 |React on address|Mask on high|Mask off high|Mask on low|Mask off low|
@@ -95,7 +95,7 @@ From 30 - 59 the CV numbers are used for the react on modus:
 | 50             | 51         | 52          | 53        | 54         |
 | 55             | 56         | 57          | 58        | 59         |
 
-From 60 - 239 the CV numbers are used for the fast clock modus:
+From 60 - 239 the LNCV numbers are used for the fast clock modus:
 
 |Time stamp|Mask on|Mask off|
 |----------|-------|--------|
