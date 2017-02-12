@@ -26,7 +26,8 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
 ## Denoting time in the interval CVs
 
 ## CV values
-|CV|Name|Possible values|
+|CV |Name                              |Possible values|
+|---|----------------------------------|---------------|
 | 0 |Address of the module             | 1 - 65535 |
 | 1 |reserved                          | 1210 |
 | 2 |Priority                          | 1-10 |
