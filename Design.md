@@ -22,9 +22,10 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
     M+16: all outputs are switched
 
 ## Masks
-We use masks to switch the output, bitwise.
-|15|14|13|12|11|10|09|08|07|06|05|04|03|02|01|00|
-|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|--|
+We use masks to switch the output, bitwise.3
+
+|15   |14   |13   |12   |11   |10   |09   |08   |07   |06   |05   |04   |03   |02   |01   |00   |
+|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 |Out15|Out14|Out13|Out12|Out11|Out10|Out09|Out08|Out07|Out06|Out05|Out04|Out03|Out02|Out01|Out00|
 
 For example value 65535 switches all outputs, value 34945 switches outputs 0, 7, 11 and 15.
