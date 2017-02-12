@@ -1,18 +1,17 @@
 # Loconet Domotica module
-This module is intended to be used in e.g. houses to switch on or off different lights. The module works with a mask for 16 outputs. 
-The code supports up to 16 outputs.
+This module is intended to be used in e.g. houses to switch on or off different lights. The module works with a mask for 16 outputs.
 
 ## Modi
 The module supports three modi:
 * React on an input message (B2, opc_input_rep)
-* Indiviual switches per output (switch using opc_sw_req)
+* Indiviual switches per output (B0, switch using opc_sw_req)
 * Fast clock enabled
 
 ### Modus: React on input message
 The module can react on 6 addresses that send opc_input_rep (0xB2) messages. For each address, the response on a high and low value can be set. A response always consists of two masks: a mask to switch on outputs, and a mask to switch off outputs.
 
 ### Modus: Individual switches
-The module has X+1 addresses, that can be used to switch outputs on/off, by sending a opc_sw_req to the module. Let M be the address of the module, set in CV 0. Then:
+The module has 16+1 addresses, that can be used to switch outputs on/off, by sending a opc_sw_req to the module. Let M be the address of the module, set in CV 0. Then:
 
 |Address| Corresponding output|
 |-------|---------------------|
@@ -41,7 +40,7 @@ If the timestamp is reached by the fast clock, then the system responds by switc
 The fast clock modus supports two flavors: overridable (CV value 1) and overrides (CV value 2). In the overridable setting, the fast clock leaves outputs that are switched off/on by the other modi untouched. In the overrides setting, the fast clock simply overrides these.
 
 ## Masks
-We use masks to switch the output, bitwise.3
+We use masks to switch the output. Each bit corresponds to an output:
 
 |15   |14   |13   |12   |11   |10   |09   |08   |07   |06   |05   |04   |03   |02   |01   |00   |
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
@@ -50,6 +49,12 @@ We use masks to switch the output, bitwise.3
 For example value 65535 switches all outputs, value 34945 switches outputs 0, 7, 11 and 15.
 
 ## Denoting time in the interval CVs
+
+For now, we choose a simple format to denote timestamps as an int:
+
+    Time = hours * 100 + minutes
+
+E.g., the CV value 1735 corresponds to timestamp 17:35.
 
 ## CV values
 |CV |Name                                  |Possible values|
