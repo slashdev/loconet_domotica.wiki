@@ -60,12 +60,12 @@ E.g., the CV value 1735 corresponds to timestamp 17:35.
 |CV |Name                                  |Possible values|
 |---|--------------------------------------|---------------|
 | 0 | Address of the module                | 1 - 65535 |
-| 1 | Reserved                             | 1210 |
+| 1 | **Reserved**                         |      |
 | 2 | Priority                             | 1-10 |
 | 3 | Fast clock modus                     |0 - switched off|
 |   |                                      |1 - switched on, overridable by other modi|
 |   |                                      |2 - switched on, fast clock always overrides other modi|
-| 4-13| Reserved for future use            |         |
+| 4-13| **Reserved for future use**        |         |
 | 14 | Brightness output 0                 | 0 - 255 |
 | 15 | Brightness output 1                 | 0 - 255 |
 | 16 | Brightness output 2                 | 0 - 255 |
