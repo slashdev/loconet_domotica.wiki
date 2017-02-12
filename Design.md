@@ -23,26 +23,31 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
 
 ## Masks and brightness of outputs
 
+## Denoting time in the interval CVs
+
 ## CV values
-0. Address of the module
-1. reserved
-2. Priority
-3. fast clock enabled: 0 - switched off, 1 - switched on, overridable by other modi, 2 - switched on, fast clock always overrides other modi
-4. React on input message: 0 - switched off, x > 0 -> x is the address
-5. Mask if input message is high
-6. Mask if input message is low
-7. Brightness output 0
-8. Brightness output 2
-9. Brightness output 3
-10. Brightness output 4
-11. Brightness output 5
-12. Brightness output 6
-13. Brightness output 7
-14. Brightness output 8
-15. Brightness output 9
-16. Brightness output 10
-17. Brightness output 11
-18. Brightness output 12
-19. Brightness output 13
-20. Brightness output 14
-21. Brightness output 15
+|CV|Name|Possible values|
+| 0 |Address of the module             | 1 - 65535 |
+| 1 |reserved                          | 1210 |
+| 2 |Priority                          | 1-10 |
+| 3 |fast clock modus                  |0 - switched off|
+|   |                                  |1 - switched on, overridable by other modi|
+|   |                                  |2 - switched on, fast clock always overrides other modi|
+| 4 | Loconet Address of input message | 0 - 65535 |
+| 5 | Mask for high input message      | 0 - 65535 |
+| 6 | Mask for low input message       | 0 - 65535 |
+| 7 | Brightness output 0              | 0 - 255 |
+| 8 | Brightness output 2              | 0 - 255 |
+| 9 | Brightness output 3              | 0 - 255 |
+|10 | Brightness output 4              | 0 - 255 |
+|11 | Brightness output 5              | 0 - 255 |
+|12 | Brightness output 6              | 0 - 255 |
+|13 | Brightness output 7              | 0 - 255 |
+|14 | Brightness output 8              | 0 - 255 |
+|15 | Brightness output 9              | 0 - 255 |
+|16 | Brightness output 10             | 0 - 255 |
+|17 | Brightness output 11             | 0 - 255 |
+|18 | Brightness output 12             | 0 - 255 |
+|19 | Brightness output 13             | 0 - 255 |
+|20 | Brightness output 14             | 0 - 255 |
+|21 | Brightness output 15             | 0 - 255 |
