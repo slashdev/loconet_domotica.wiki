@@ -93,7 +93,8 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 | 58 | Mask on for low input message #56   | 0 - 65535 |
 | 59 | Mask off for low input message #56  | 0 - 65535 |
 
-From 60 - 239 the addresses are used as time slots:
+From 60 - 239 the addresses are used for the fast clock modus:
+
 |Time|Mask on|Mask off|
 |----|-------|--------|
 |60|61|62|
