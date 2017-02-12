@@ -41,7 +41,9 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 | 3 | Fast clock modus                     |0 - switched off|
 |   |                                      |1 - switched on, overridable by other modi|
 |   |                                      |2 - switched on, fast clock always overrides other modi|
-| 15 | Brightness output 0                 | 0 - 255 |
+| 4-13| Reserved for future use            |         |
+| 14 | Brightness output 0                 | 0 - 255 |
+| 15 | Brightness output 1                 | 0 - 255 |
 | 16 | Brightness output 2                 | 0 - 255 |
 | 17 | Brightness output 3                 | 0 - 255 |
 | 18 | Brightness output 4                 | 0 - 255 |
@@ -59,14 +61,15 @@ For example value 65535 switches all outputs, value 34945 switches outputs 0, 7,
 
 From 30 - 59 the CV numbers are used for the react on modus:
 
-|No|React address|Mask on high|Mask off high|Mask on low|Mask off low|
-|--|-------------|------------|-------------|-----------|------------|
-|1 | 30          | 31         | 32          | 33        | 34         |
-|2 | 35          | 36         | 37          | 38        | 39         |
-|3 | 40          | 41         | 42          | 43        | 44         |
-|4 | 45          | 46         | 47          | 48        | 49         |
-|5 | 50          | 51         | 52          | 53        | 54         |
-|6 | 55          | 56         | 57          | 58        | 59         |
+
+|Number|React address|Mask on high|Mask off high|Mask on low|Mask off low|
+|------|-------------|------------|-------------|-----------|------------|
+|    1 | 30          | 31         | 32          | 33        | 34         |
+|    2 | 35          | 36         | 37          | 38        | 39         |
+|    3 | 40          | 41         | 42          | 43        | 44         |
+|    4 | 45          | 46         | 47          | 48        | 49         |
+|    5 | 50          | 51         | 52          | 53        | 54         |
+|    6 | 55          | 56         | 57          | 58        | 59         |
 
 From 60 - 239 the CV numbers are used for the fast clock modus:
 
