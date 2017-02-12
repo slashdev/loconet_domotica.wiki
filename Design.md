@@ -34,21 +34,21 @@ The module has X+1 addresses, that can be used to switch outputs on/off, by send
 | 3 | Fast clock modus                 |0 - switched off|
 |   |                                  |1 - switched on, overridable by other modi|
 |   |                                  |2 - switched on, fast clock always overrides other modi|
-| 4 | Loconet Address of input message | 0 - 65535 |
-| 5 | Mask for high input message      | 0 - 65535 |
-| 6 | Mask for low input message       | 0 - 65535 |
-| 7 | Brightness output 0              | 0 - 255 |
-| 8 | Brightness output 2              | 0 - 255 |
-| 9 | Brightness output 3              | 0 - 255 |
-|10 | Brightness output 4              | 0 - 255 |
-|11 | Brightness output 5              | 0 - 255 |
-|12 | Brightness output 6              | 0 - 255 |
-|13 | Brightness output 7              | 0 - 255 |
-|14 | Brightness output 8              | 0 - 255 |
-|15 | Brightness output 9              | 0 - 255 |
-|16 | Brightness output 10             | 0 - 255 |
-|17 | Brightness output 11             | 0 - 255 |
-|18 | Brightness output 12             | 0 - 255 |
-|19 | Brightness output 13             | 0 - 255 |
-|20 | Brightness output 14             | 0 - 255 |
-|21 | Brightness output 15             | 0 - 255 |
+| 4 | Brightness output 0              | 0 - 255 |
+| 5 | Brightness output 2              | 0 - 255 |
+| 6 | Brightness output 3              | 0 - 255 |
+| 7 | Brightness output 4              | 0 - 255 |
+| 8 | Brightness output 5              | 0 - 255 |
+| 9 | Brightness output 6              | 0 - 255 |
+|10 | Brightness output 7              | 0 - 255 |
+|11 | Brightness output 8              | 0 - 255 |
+|12 | Brightness output 9              | 0 - 255 |
+|13 | Brightness output 10             | 0 - 255 |
+|14 | Brightness output 11             | 0 - 255 |
+|15 | Brightness output 12             | 0 - 255 |
+|16 | Brightness output 13             | 0 - 255 |
+|17 | Brightness output 14             | 0 - 255 |
+|18 | Brightness output 15             | 0 - 255 |
+|19 | Loconet address of input message | 0 - 65535 |
+|20 | Mask for high input message      | 0 - 65535 |
+|21 | Mask for low input message       | 0 - 65535 |
