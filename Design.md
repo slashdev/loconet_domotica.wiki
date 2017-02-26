@@ -34,10 +34,7 @@ The module has 16+1 addresses, that can be used to switch outputs on/off, by sen
 | M+16  | All outputs |
 
 ### Modus: Fast clock enabled
-There are 60 time stamps available on which the module can respond. A response consists of two masks: one to switch on outputs, and one to switch off outputs. 
-If the timestamp is reached by the fast clock, then the system responds by switching the outputs on/off based on these two masks.
-
-The fast clock modus supports two flavors: overridable (value 1) and overrides (value 2). In the overridable setting, the fast clock leaves outputs that are switched off/on by the other modi untouched. In the overrides setting, the fast clock simply overrides these.
+There are 60 time stamps available on which the module can respond. If the timestamp is reached by the fast clock, then the system responds by switching the outputs on/off based on these two masks.
 
 ## Masks
 We use masks to switch the output. Each bit corresponds to an output:
